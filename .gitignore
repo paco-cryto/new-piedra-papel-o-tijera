@@ -1,0 +1,5 @@
+build/
+rps
+*.o
+savegame.dat
+*.tmp
